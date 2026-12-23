@@ -106,7 +106,7 @@ def check(path: Path) -> None:
         need('width=' in img and 'height=' in img, f"img without width/height (CLS): {img[:80]}")
 
     # Inline HTML that leaked into text as escaped tags.
-    for bad in ("&lt;a href", "&lt;a ", "&lt;/a&gt;", "&lt;strong&gt;", "&lt;em&gt;"):
+    for bad in ("&lt;a href", "&lt;a ", "&lt;/a&gt;", "&lt;strong&gt;", "&lt;em&gt;", "&amp;amp;"):
         need(bad not in html, f"escaped HTML rendered as text: {bad}")
 
     blocks = attr(html, r'<script type="application/ld\+json">(.*?)</script>')

@@ -128,5 +128,5 @@ Before you fly, do the [K-ETA and e-Arrival Card check for 2027](/posts/k-eta-ex
 8. AP News — "South Korea allows Google to export map data after years of frustration," February 27, 2026: <a href="https://apnews.com/article/south-korea-google-maps-export-data-74d8c4d3e041a055f0bf1524ebdb9149" rel="noopener">apnews.com</a>
 9. Korea Out Loud — "Does Google Maps Work in South Korea? Walking Directions (2026)," checked December 20, 2026: <a href="https://koreaoutloud.com/travel/google-maps-vs-naver-kakaomap-korea/" rel="noopener">koreaoutloud.com</a>
 10. Korea Tourism Times — "Seoul Climate Card 2026: Buy the 1–7 Day Pass With a Foreign Card at Subway Machines," December 3, 2026: <a href="https://koreatourismtimes.com/article/2026-12-03/n4/en" rel="noopener">koreatourismtimes.com</a>
-11. Korea Sorted — "Kakao Taxi for Foreigners (2026): Foreign Card &amp; k.ride," October 7, 2026: <a href="https://koreasorted.com/kakao-taxi-foreigners/" rel="noopener">koreasorted.com</a>
+11. Korea Sorted — "Kakao Taxi for Foreigners (2026): Foreign Card & k.ride," October 7, 2026: <a href="https://koreasorted.com/kakao-taxi-foreigners/" rel="noopener">koreasorted.com</a>
 12. Guide Korea — "Paying with Foreign Cards in Korea: Transit and Payments," updated November 13, 2026: <a href="https://guide-korea.com/essentials/cards-and-payment/" rel="noopener">guide-korea.com</a>
