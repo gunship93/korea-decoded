@@ -191,6 +191,9 @@ def inline(site: dict, text: str) -> str:
         return f"\x00{len(stash) - 1}\x00"
 
     text = re.sub(r"`([^`]+)`", lambda m: keep(f"<code>{e(m.group(1))}</code>"), text)
+    # Keep small inline HTML tags (e.g. <a href="..."> in source lists) instead of escaping them.
+    text = re.sub(r"</?(?:a|abbr|b|br|em|i|kbd|mark|small|span|strong|sub|sup)\b[^>]*>",
+                  lambda m: keep(m.group(0)), text)
     text = e(text)
 
     def img(m: re.Match) -> str:
