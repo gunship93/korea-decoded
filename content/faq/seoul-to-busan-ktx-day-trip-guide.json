@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Can you do a Seoul to Busan day trip by KTX?",
+    "answer": "Yes. The first KTX leaves Seoul Station at 05:13 and arrives at Busan at 07:50, and the last daily train back leaves Busan at 22:10 and reaches Seoul Station at 00:42 — 14 hours 20 minutes in Busan. If you want a later start, the 08:58 KTX-Cheongryong 21 (the fastest train at 2 hours 18 minutes) arrives at 11:16 and still leaves almost 11 hours. From Suseo the first train is 05:30 and there is a 23:00 return that arrives at 01:17. Trains are retimed with each Korail timetable change, so check your date in the Korail English site or KORAIL+ app before you book. Note that the 00:42 arrival is after the Seoul subway stops, so plan a taxi, an owl bus or a hotel near Seoul Station."
+  },
+  {
+    "question": "How much is a Seoul to Busan KTX ticket in 2026?",
+    "answer": "A standard-class (일반실) adult ticket from Seoul Station to Busan is ₩54,400 one way, or ₩78,900 for first class (특실); a round trip at the standard fare is ₩108,800. The price dropped from ₩59,800 on September 1, 2026, when Korail merged SRT into KTX and cut high-speed fares by about 10% on average for three years. From Suseo Station the standard fare is ₩52,900 (₩76,700 first class). Fares follow the train's route, not just the station pair, so some trains via Seodae-gu or Gupo cost slightly less — down to ₩48,000 on some timings — and the booking screen shows the exact fare for the train you choose."
+  },
+  {
+    "question": "Can I book KTX tickets with a foreign credit card and no Korean phone number?",
+    "answer": "Yes. Use Korail's English site at korail.com/global/eng as a non-member: you need only an email address and a password (write them down exactly — they are the only way to pull up, change or refund the ticket), and you can pay with an overseas Visa, Mastercard or UnionPay card. Sales open at 07:00 Korea time two months before departure (since October 1, 2026). Korail does not document overseas-card support for the KORAIL+ app the way it does for the website, and travellers report foreign cards being declined there, so try the website first. If a payment keeps failing, buy at the station: counters accept overseas cards and sell until departure, and Seoul Station has a foreigner priority counter with real-time AI interpretation in 15 languages. KTX tickets are sold only at railway stations, not at subway ticket offices."
+  }
+]
