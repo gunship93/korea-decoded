@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Korea Decoded">
+  <rect width="64" height="64" rx="15" fill="#16304a"/>
+  <path d="M32 10.5c-8.3 0-15 6.4-15 14.7C17 36.4 32 53.5 32 53.5S47 36.4 47 25.2c0-8.3-6.7-14.7-15-14.7z" fill="#faf5ec"/>
+  <circle cx="32" cy="25.4" r="5.8" fill="#d4553a"/>
+  <circle cx="32" cy="25.4" r="2.2" fill="#faf5ec"/>
+</svg>

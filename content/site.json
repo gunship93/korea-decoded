@@ -1,0 +1,41 @@
+{
+  "title": "Korea Decoded",
+  "tagline": "No-fluff English guides for K-ETA, local apps, tax refunds, and getting around Seoul like a resident.",
+  "description": "Korea Decoded explains South Korea's entry rules, must-have apps, tax refunds and Seoul practicalities in plain English — checked against official government and operator sources and updated when the rules change.",
+  "author": "Rick",
+  "github": "gunship93",
+  "repo": "korea-decoded",
+  "base_url": "https://gunship93.github.io/korea-decoded",
+  "base_path": "/korea-decoded",
+  "lang": "en",
+  "locale": "en_US",
+  "og_locale": "en_US",
+  "adsense_client": "",
+  "logo": "assets/images/logo.png",
+  "favicon": "assets/images/favicon.svg",
+  "apple_touch_icon": "assets/images/apple-touch-icon.png",
+  "google_site_verification": "",
+  "bing_site_verification": "",
+  "categories": [
+    {
+      "name": "Entry & Visa",
+      "slug": "entry-visa",
+      "description": "K-ETA, visa-free entry, arrival cards and the paperwork you actually need before boarding a flight to Korea."
+    },
+    {
+      "name": "Apps & Transit",
+      "slug": "apps-transit",
+      "description": "Which apps work in Korea with a foreign phone and a foreign card — maps, taxis, translation, subway passes and T-money."
+    },
+    {
+      "name": "Shopping & Tax",
+      "slug": "shopping-tax",
+      "description": "Instant and airport tax refunds, Olive Young, Daiso, minimum spend rules and how to get your VAT back without losing an afternoon."
+    },
+    {
+      "name": "Seoul Tips",
+      "slug": "seoul-tips",
+      "description": "Neighbourhood shortcuts, subway exits, ordering at kiosks and other small things that make Seoul feel easy by day two."
+    }
+  ]
+}

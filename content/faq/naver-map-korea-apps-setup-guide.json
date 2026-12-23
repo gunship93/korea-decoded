@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Does Google Maps work in South Korea yet?",
+    "answer": "Partly. As of December 2026 Google Maps in Korea shows places, reviews and public-transit routes, but still does not provide turn-by-turn walking or driving directions. Korea conditionally approved exporting detailed map data to Google on February 27, 2026 and confirmed the security conditions were met on November 13, 2026, but data transfer is only expected from early 2027 and Google has not announced a date for navigation to go live. Use Naver Map to get around in the meantime."
+  },
+  {
+    "question": "Can I tap my foreign credit card on Seoul subways and buses?",
+    "answer": "Not yet. As of November 2026 overseas Visa and Mastercard cards do not work at subway gates or on city buses. Seoul plans contactless foreign-card readers on city buses from January 2027 and on subway Lines 1–8 during 2027, with the wider capital area by 2028–2030. For now, buy a Climate Card short-term pass at a newer Lines 1–8 ticket machine with your foreign card (average 3.7% fee), charge a T-money card with cash, or use mobile T-money on iPhone with a Mastercard, American Express or UnionPay card."
+  },
+  {
+    "question": "Which taxi app should a visitor set up before landing?",
+    "answer": "k.ride. It is Kakao Mobility's app for foreign visitors, calls the same Kakao T taxis, signs up with a phone number plus Google, Apple or email, and accepts overseas cards, PayPal, Alipay+ and WeChat Pay with no Korean phone number. Kakao T itself requires a Kakao account and SMS verification that often fails on foreign numbers; if it works for you, you can register a Visa, Mastercard, JCB or AMEX card in the same name as your account, or choose to pay the driver directly."
+  }
+]

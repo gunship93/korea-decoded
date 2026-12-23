@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://gunship93.github.io/korea-decoded/sitemap.xml
