@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What time is the last AREX train from Incheon Airport to Seoul?",
+    "answer": "The last all-stop train that runs through to Seoul Station leaves Terminal 1 at 23:38 and Terminal 2 at 23:32, arriving at Seoul Station at 00:38 (weekday and holiday timetables have the same last departures). The last Express leaves Terminal 1 at 22:48 and Terminal 2 at 22:40, arriving at 23:31. One more all-stop train follows — 23:56 from Terminal 1 and 23:50 from Terminal 2 — but it terminates at Digital Media City, not Seoul Station or Hongik University, and nothing runs after it until the first train around 05:08–05:14. With a transit card, the all-stop costs ₩4,750 from Terminal 1 or ₩5,350 from Terminal 2 to Seoul Station; the Express is ₩13,000."
+  },
+  {
+    "question": "What is the cheapest way from Incheon Airport to Seoul late at night?",
+    "answer": "If you can reach the platform before the last all-stop train (23:38 from Terminal 1, 23:32 from Terminal 2), that train is the cheapest at ₩4,750 or ₩5,350 to Seoul Station with a T-money card, and it also stops at Gongdeok and Hongik University. If you miss it, the Seoul night buses are the next cheapest option: N6000 and N6002 cost ₩17,000 for adults, N6701 and N6703 cost ₩18,000, and they run until roughly 04:20–04:50. Tickets are bought at the airport ticket booth or machines. A taxi after 11 p.m. adds a 40% late-night surcharge to the meter, so it is the most expensive option for one or two people."
+  },
+  {
+    "question": "Are there buses from Incheon Airport to Seoul after midnight?",
+    "answer": "Yes. Four night bus routes run from the airport into Seoul: N6000 to Gangnam Express Bus Terminal, N6002 to Hongdae, Gwanghwamun, Dongdaemun and Cheongnyangni, N6701 to Mapo, Seoul Station, Euljiro 1-ga and Dongdaemun Design Plaza, and N6703 to Seorae Village, COEX, Jamsil, Gangbyeon and Gwangnaru. They leave about every 20–60 minutes from just before midnight, not continuously: from Terminal 1 the last bus before a gap is around 01:40–02:10 and the next leaves at 03:40, and from Terminal 2 nothing runs between 01:50 and 03:20. Buy a ticket at the counter or ticket machine before boarding; N6701 and N6703 can also be booked in the T-money GO app."
+  }
+]
