@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Should I buy an eSIM, a physical SIM or pocket Wi-Fi for Korea?",
+    "answer": "For one traveler with an unlocked phone that supports eSIM (dial *#06# and look for an EID), buy a Korean carrier eSIM online from KT, SK Telecom or LG U+ and install it from the QR code before you fly. LTE prices are almost the same across the three: ₩6,500 for 1 day, ₩27,500 for 5 days, ₩38,500 for 10 days and ₩71,500 for 30 days (LG U+ shows only 1–6 day prices in its default view). Choose a physical SIM if your phone has no EID or you want counter staff to set it up; it costs the same at KT and SK Telecom and is collected with your passport on the 1st-floor arrivals level at Incheon. Rent pocket Wi-Fi (₩4,400 a day, ₩22,000 for 5 days) only for two or more people or if you carry a laptop — it needs a passport and a credit card in your own name for the deposit, and KT's 30-day plan is ₩55,000."
+  },
+  {
+    "question": "Do I need a Korean phone number, and can a tourist SIM receive SMS verification codes?",
+    "answer": "Only if you want to book restaurants or taxis through apps that text you a code. Data-only eSIMs and SIMs cannot receive SMS verification codes, and pocket Wi-Fi has no number at all. A 010 number with calls and texts comes with voice-included plans: SK Telecom's LTE eSIM or SIM includes a 010 number from 2 days (₩12,000), KT's Data & Voice starts at ₩23,500 for 3 days (about 60 minutes of calls) and LG U+ sells Data + Voice at airport counters only, with voice top-ups from ₩5,500 for 20 minutes. Incoming calls and texts are free after passport verification and outgoing calls need a top-up. None of these numbers works for bank or government identity verification."
+  },
+  {
+    "question": "Where are the 24-hour SIM counters at Incheon Airport?",
+    "answer": "All counters are on the 1st floor (arrivals level, outside customs). In Terminal 1, KT, SK Telecom and LG U+ all staff the Arrival Hall F counter (west, opposite Exit 13) 24 hours; their Arrival Hall A counter (east, opposite Exit 2) is open 06:00–22:00. In Terminal 2, KT and LG U+ counters near Exit 4 are open 24 hours, and the SK Telecom counter near Exit 7 is open 24 hours (the LG U+ counter near Exit 7 closes at 22:00). Terminal 2's 3rd-floor counters between check-in counters F and G are open 06:00–22:00 for departing travelers. Pocket Wi-Fi rented at an airport counter must be returned at an arrivals-level counter before you go through immigration on your way home; Terminal 1 Hall F and Terminal 2 near Exit 7 have 24-hour desks."
+  }
+]
