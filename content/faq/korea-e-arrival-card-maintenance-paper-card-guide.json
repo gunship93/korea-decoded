@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Is Korea's e-Arrival Card website working right now?",
+    "answer": "No. On December 29, 2026, e-arrivalcard.go.kr still showed an EAC System Maintenance notice saying the site is down from December 14, 2026 (from 9:30 p.m. KST) to January 6, 2027 (KST), and that the schedule may change. During this period, travellers who need an arrival card fill in a paper card on the plane or after arriving at the airport or seaport. If your arrival falls near January 6, check the official site again before you fly."
+  },
+  {
+    "question": "Do K-ETA-exempt travellers need a paper arrival card while the e-Arrival Card site is down?",
+    "answer": "Yes, in most cases. Being exempt from K-ETA does not exempt you from the arrival card. If you enter visa-free from a K-ETA-exempt country such as the US, UK, Japan or Australia, you hold no K-ETA approval, so you must complete an arrival card — the paper form during the maintenance window. Only travellers with a valid, approved K-ETA, registered foreign residents (including permanent resident and overseas Korean residence card holders), airline crew and some group visa holders are exempt from the arrival card."
+  },
+  {
+    "question": "What do I need to fill in on the paper arrival card?",
+    "answer": "The paper card is written in Korean or English and asks for your family name and given name, sex, nationality, date of birth, occupation, address and phone number in Korea, purpose of visit, departure date, departure flight or vessel number (optional) and your signature. It does not ask for your passport number or your incoming flight number. Spell your name as in your passport, give your hotel name and full address with its phone number, and bring your own pen — forms are handed out on the plane and are available at the airport before passport control."
+  }
+]
