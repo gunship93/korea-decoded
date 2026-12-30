@@ -1,0 +1,14 @@
+[
+  {
+    "question": "Can I withdraw cash from a Korean ATM with a foreign Visa or Mastercard?",
+    "answer": "Yes, if the machine is marked with a \"Global\" sign or shows your card network's logo — Visa/PLUS, Mastercard/Cirrus, JCB or UnionPay. Choose English, pick the overseas-card or foreign-card option, enter the amount in won and read the fee on screen before you confirm. Most Korean ATMs are open until 23:00 and many run 24 hours, but convenience-store ATMs often charge higher fees than bank machines, and a bank branch's machines can close with the building. At Incheon Airport the official facilities list shows ATMs in both terminals, including 24-hour Woori Bank ATMs and a Hana Bank ATM near Exit 4 on the Terminal 1 arrivals floor (06:00–22:00); check the Global sign or your network's logo on the machine itself."
+  },
+  {
+    "question": "How much does a Korean ATM charge for a foreign card?",
+    "answer": "Korean banks do not publish a fixed won fee for foreign-issued cards. KB Kookmin's published CD/ATM fee table covers KB's own cards and says non-KB customers follow their own bank's ATM charge system, and Hana Bank's ATM FAQ lists supported networks and country restrictions rather than a price. The Korean machine shows its surcharge on screen before you confirm, and cancelling at that screen costs nothing. Traveller reports in 2026 commonly put the surcharge at roughly ₩3,000–₩5,000 per withdrawal at bank machines (most often near ₩3,600), with convenience-store machines higher — treat that as a rough range only. On top of it, your own bank may charge an overseas ATM fee and a foreign transaction fee."
+  },
+  {
+    "question": "Should I choose KRW or my home currency at a Korean ATM?",
+    "answer": "Choose Korean won (KRW) and decline any offer to charge you in your home currency — that offer is dynamic currency conversion (DCC). You still get won in cash either way; DCC only decides which currency your card is billed in, and Visa says it often carries a 3–5% markup through an inflated exchange rate. Visa's rules require the screen to show the amount in both currencies, the exchange rate and any fee, and to let you accept or decline; declining does not cancel the withdrawal. Your own bank then converts the won amount later, and the Korean machine's fee and your bank's fees still apply."
+  }
+]
