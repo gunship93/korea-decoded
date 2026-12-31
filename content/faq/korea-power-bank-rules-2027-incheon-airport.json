@@ -1,0 +1,14 @@
+[
+  {
+    "question": "What is the power bank limit on flights to and from Korea from January 1, 2027?",
+    "answer": "Two power banks per person, each rated 100Wh (about 27,000mAh at 3.7V) or less, carried in the cabin only. Any power bank over 100Wh is banned from both the cabin and checked baggage; the previous route of carrying a 100–160Wh power bank with airline approval was removed when the 68th edition of IATA's Dangerous Goods Regulations took effect on January 1, 2027. The limit is per battery, not per trip: two 20,000mAh packs (74Wh each) are allowed, but one 30,000mAh pack at 3.7V (111Wh) is not."
+  },
+  {
+    "question": "How do I work out whether my power bank is 100Wh or less?",
+    "answer": "Read the Wh figure printed on the power bank first — that is the number that counts. If only mAh is printed, calculate Wh = mAh × V ÷ 1,000 using the rated voltage: at 3.7V, 10,000mAh is 37Wh, 20,000mAh is 74Wh and 27,000mAh is 99.9Wh, which all pass; 30,000mAh at 3.7V is 111Wh, which does not. The same 30,000mAh unit with 3.2V lithium iron phosphate cells is 96Wh and passes if the label says so. If capacity is printed per voltage, calculate at the highest voltage, and a battery with no readable capacity or voltage marking cannot be carried."
+  },
+  {
+    "question": "Where do I keep a power bank on the plane, and can I use it in flight?",
+    "answer": "Keep it on your body or in the seat-back pocket in front of you, never in the overhead bin. Cover the terminals with insulating tape or put each power bank in its own zip bag or protective pouch to prevent short circuits. Korean carriers and the Korean government's rules in force since April 20, 2026 prohibit using a power bank to charge your phone and recharging the power bank itself in flight (Jeju Air notes an exception for medical devices such as a portable oxygen concentrator), and swollen, damaged or recalled power banks are refused at boarding."
+  }
+]
